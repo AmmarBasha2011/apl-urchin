@@ -1,0 +1,20 @@
+{
+  "name": "urchin",
+  "package": "urchin",
+  "version": "1.0.0",
+  "title": "مكتبة urchin — مكتبة urchin للغة APL للغة APL",
+  "description": "مكتبة urchin للغة APL. كلمات عربية للغة APL تلف حزمة urchin.",
+  "entry": "urchin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "urchin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "urchin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-urchin"
+}
