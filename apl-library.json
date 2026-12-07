@@ -2,7 +2,7 @@
   "name": "urchin",
   "package": "urchin",
   "version": "1.0.0",
-  "title": "مكتبة urchin — مكتبة urchin للغة APL للغة APL",
+  "title": "مكتبة urchin للغة APL",
   "description": "مكتبة urchin للغة APL. كلمات عربية للغة APL تلف حزمة urchin.",
   "entry": "urchin_funcs.py",
   "license": "PSF-2.0",
